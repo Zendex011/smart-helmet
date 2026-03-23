@@ -1,0 +1,18 @@
+               ┌────────────────────┐
+               │   Safety Core      │
+               │ (Crash detection)  │
+               └─────────┬──────────┘
+                         │
+                Emergency triggered
+                         │
+            ┌────────────▼────────────┐
+            │ Voice Command Engine     │
+            │ (Cancel / Confirm)       │
+            └────────────┬────────────┘
+                         │
+                Non-critical queries
+                         │
+            ┌────────────▼────────────┐
+            │   Local LLM Assistant    │
+            │ (Info only)              │
+            └─────────────────────────┘

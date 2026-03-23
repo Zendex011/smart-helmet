@@ -1,0 +1,782 @@
+[
+  {
+    "name": "Chettinadu Hospital & Research Institute",
+    "type": "hospital",
+    "lat": 12.7960844039917,
+    "lon": 80.21552276611328
+  },
+  {
+    "name": "Police Booth",
+    "type": "police",
+    "lat": 12.897565841674805,
+    "lon": 80.18231964111328
+  },
+  {
+    "name": "Rajan Hospital",
+    "type": "hospital",
+    "lat": 12.892849922180176,
+    "lon": 80.18360137939453
+  },
+  {
+    "name": "Dr Mohan's Diabetes Hospital",
+    "type": "hospital",
+    "lat": 12.92557430267334,
+    "lon": 80.12813568115234
+  },
+  {
+    "name": "Chellam Hospital",
+    "type": "hospital",
+    "lat": 12.901294708251953,
+    "lon": 80.15837860107422
+  },
+  {
+    "name": "Guduvancherry Police Station",
+    "type": "police",
+    "lat": 12.84392261505127,
+    "lon": 80.06158447265625
+  },
+  {
+    "name": "police station s11",
+    "type": "police",
+    "lat": 12.925416946411133,
+    "lon": 80.11289978027344
+  },
+  {
+    "name": "D6 Police Station",
+    "type": "police",
+    "lat": 12.78906536102295,
+    "lon": 80.0309829711914
+  },
+  {
+    "name": "Thalambur Police Station",
+    "type": "police",
+    "lat": 12.846900939941406,
+    "lon": 80.22718048095703
+  },
+  {
+    "name": "government child health center",
+    "type": "hospital",
+    "lat": 12.924166679382324,
+    "lon": 80.12744903564453
+  },
+  {
+    "name": "Christdas hospital",
+    "type": "hospital",
+    "lat": 12.922971725463867,
+    "lon": 80.12982177734375
+  },
+  {
+    "name": "Sugam homeopathic hospital",
+    "type": "hospital",
+    "lat": 12.92309856414795,
+    "lon": 80.13082122802734
+  },
+  {
+    "name": "Dr. KK eye care center",
+    "type": "hospital",
+    "lat": 12.922065734863281,
+    "lon": 80.13813018798828
+  },
+  {
+    "name": "Be Well Hospital",
+    "type": "hospital",
+    "lat": 12.92201042175293,
+    "lon": 80.14177703857422
+  },
+  {
+    "name": "Chellam Super Speciality Center",
+    "type": "hospital",
+    "lat": 12.923785209655762,
+    "lon": 80.15895080566406
+  },
+  {
+    "name": "New Life Hospital",
+    "type": "hospital",
+    "lat": 12.922516822814941,
+    "lon": 80.15223693847656
+  },
+  {
+    "name": "J-10 Semmenchery Police Station",
+    "type": "police",
+    "lat": 12.900856018066406,
+    "lon": 80.22801208496094
+  },
+  {
+    "name": "Government Health Center",
+    "type": "hospital",
+    "lat": 12.8855619430542,
+    "lon": 80.15159606933594
+  },
+  {
+    "name": "Annai Therasa Hospital",
+    "type": "hospital",
+    "lat": 12.891740798950195,
+    "lon": 80.1412582397461
+  },
+  {
+    "name": "Government Veterinary Hospital",
+    "type": "hospital",
+    "lat": 12.885516166687012,
+    "lon": 80.15228271484375
+  },
+  {
+    "name": "Kottakkal Arya Vaidhyasala",
+    "type": "hospital",
+    "lat": 12.920372009277344,
+    "lon": 80.14439392089844
+  },
+  {
+    "name": "Marhura hospital",
+    "type": "hospital",
+    "lat": 12.836928367614746,
+    "lon": 80.22756958007812
+  },
+  {
+    "name": "Dr.Agarwal's Eye Hospital Ltd, Tambaram",
+    "type": "hospital",
+    "lat": 12.929760932922363,
+    "lon": 80.12004852294922
+  },
+  {
+    "name": "Mano Hospital",
+    "type": "hospital",
+    "lat": 12.92232608795166,
+    "lon": 80.09613800048828
+  },
+  {
+    "name": "S K Nursing Home Pvt Ltd",
+    "type": "hospital",
+    "lat": 12.92893123626709,
+    "lon": 80.1170883178711
+  },
+  {
+    "name": "Deepam Hospital",
+    "type": "hospital",
+    "lat": 12.92940902709961,
+    "lon": 80.11743927001953
+  },
+  {
+    "name": "Christudas Orthopaedic Speciality Hospital",
+    "type": "hospital",
+    "lat": 12.92141342163086,
+    "lon": 80.12747955322266
+  },
+  {
+    "name": "Gajanan Hospitals Pvt Ltd",
+    "type": "hospital",
+    "lat": 12.92643928527832,
+    "lon": 80.11177062988281
+  },
+  {
+    "name": "Sri Kumaran Hospital",
+    "type": "hospital",
+    "lat": 12.927847862243652,
+    "lon": 80.11186218261719
+  },
+  {
+    "name": "Dr. K.K. Surgical and Paediatric Centre Pvt Ltd",
+    "type": "hospital",
+    "lat": 12.922037124633789,
+    "lon": 80.13824462890625
+  },
+  {
+    "name": "Bethesda Hospital and Child Care Centre",
+    "type": "hospital",
+    "lat": 12.92177963256836,
+    "lon": 80.14510345458984
+  },
+  {
+    "name": "Babu's Maternity Hospital",
+    "type": "hospital",
+    "lat": 12.929491996765137,
+    "lon": 80.11947631835938
+  },
+  {
+    "name": "Chettinad Hospital",
+    "type": "hospital",
+    "lat": 12.797155380249023,
+    "lon": 80.21759796142578
+  },
+  {
+    "name": "NN Hospital",
+    "type": "hospital",
+    "lat": 12.930096626281738,
+    "lon": 80.11884307861328
+  },
+  {
+    "name": "Sindu Hospital",
+    "type": "hospital",
+    "lat": 12.920658111572266,
+    "lon": 80.14340209960938
+  },
+  {
+    "name": "Srm Medical College Hospital And Research Centre",
+    "type": "hospital",
+    "lat": 12.821040153503418,
+    "lon": 80.04795837402344
+  },
+  {
+    "name": "Kasthuri Hospital, Chennai",
+    "type": "hospital",
+    "lat": 12.926939964294434,
+    "lon": 80.1146469116211
+  },
+  {
+    "name": "Christhudass Hospital",
+    "type": "hospital",
+    "lat": 12.851564407348633,
+    "lon": 80.06668853759766
+  },
+  {
+    "name": "K.R. Hospital",
+    "type": "hospital",
+    "lat": 12.842394828796387,
+    "lon": 80.05760192871094
+  },
+  {
+    "name": "Tagore Medical College Hospital",
+    "type": "hospital",
+    "lat": 12.860133171081543,
+    "lon": 80.13587188720703
+  },
+  {
+    "name": "Shri Isari Velan Hospital",
+    "type": "hospital",
+    "lat": 12.84669303894043,
+    "lon": 80.19725799560547
+  },
+  {
+    "name": "Vn Allergy & Asthma Research Centre",
+    "type": "hospital",
+    "lat": 12.927522659301758,
+    "lon": 80.11254119873047
+  },
+  {
+    "name": "Suraj Hospital",
+    "type": "hospital",
+    "lat": 12.910778045654297,
+    "lon": 80.1967544555664
+  },
+  {
+    "name": "Bethesda Medical Mission Hospital",
+    "type": "hospital",
+    "lat": 12.926219940185547,
+    "lon": 80.10299682617188
+  },
+  {
+    "name": "Naveen Hospital",
+    "type": "hospital",
+    "lat": 12.79357624053955,
+    "lon": 80.0270767211914
+  },
+  {
+    "name": "Arokya Annai Hospital",
+    "type": "hospital",
+    "lat": 12.846749305725098,
+    "lon": 80.0869140625
+  },
+  {
+    "name": "Sri Meenachi Hospital",
+    "type": "hospital",
+    "lat": 12.850128173828125,
+    "lon": 80.14035034179688
+  },
+  {
+    "name": "Nithya Gurru Hospital",
+    "type": "hospital",
+    "lat": 12.86764144897461,
+    "lon": 80.07604217529297
+  },
+  {
+    "name": "Thangam Hospital",
+    "type": "hospital",
+    "lat": 12.840045928955078,
+    "lon": 80.0560073852539
+  },
+  {
+    "name": "G.V. Hospital",
+    "type": "hospital",
+    "lat": 12.814332008361816,
+    "lon": 80.0770034790039
+  },
+  {
+    "name": "Suriya Ayurveda Hospital",
+    "type": "hospital",
+    "lat": 12.858863830566406,
+    "lon": 80.05609130859375
+  },
+  {
+    "name": "Rishika Ortho, Spine and Joint Speciality Centre",
+    "type": "hospital",
+    "lat": 12.84410285949707,
+    "lon": 80.05873107910156
+  },
+  {
+    "name": "Sugam Hospital",
+    "type": "hospital",
+    "lat": 12.8268404006958,
+    "lon": 80.16630554199219
+  },
+  {
+    "name": "Sri Kamatchi Hospital",
+    "type": "hospital",
+    "lat": 12.905003547668457,
+    "lon": 80.09297180175781
+  },
+  {
+    "name": "Magna Open Health Service",
+    "type": "hospital",
+    "lat": 12.857641220092773,
+    "lon": 80.06947326660156
+  },
+  {
+    "name": "Arokya Hospital",
+    "type": "hospital",
+    "lat": 12.831974029541016,
+    "lon": 80.07083892822266
+  },
+  {
+    "name": "Saradha Hospital",
+    "type": "hospital",
+    "lat": 12.908095359802246,
+    "lon": 80.0926742553711
+  },
+  {
+    "name": "Arokia Annai Hospital",
+    "type": "hospital",
+    "lat": 12.867847442626953,
+    "lon": 80.06486511230469
+  },
+  {
+    "name": "Deepam Hospital",
+    "type": "hospital",
+    "lat": 12.847151756286621,
+    "lon": 80.06320190429688
+  },
+  {
+    "name": "Kathir Memorial Hospital",
+    "type": "hospital",
+    "lat": 12.849349975585938,
+    "lon": 80.14173889160156
+  },
+  {
+    "name": "Punarjeevan Hospital",
+    "type": "hospital",
+    "lat": 12.81787109375,
+    "lon": 80.22216796875
+  },
+  {
+    "name": "K.S. Child Care Hospital",
+    "type": "hospital",
+    "lat": 12.842781066894531,
+    "lon": 80.05745697021484
+  },
+  {
+    "name": "Supreme Speciality Hospitals",
+    "type": "hospital",
+    "lat": 12.806315422058105,
+    "lon": 80.22441864013672
+  },
+  {
+    "name": "Sri Multi Speciality Homeopathy Clinic",
+    "type": "hospital",
+    "lat": 12.882086753845215,
+    "lon": 80.0765609741211
+  },
+  {
+    "name": "Sri Raghav Child Care Centre",
+    "type": "hospital",
+    "lat": 12.911081314086914,
+    "lon": 80.09639739990234
+  },
+  {
+    "name": "Thalir Hospital",
+    "type": "hospital",
+    "lat": 12.866240501403809,
+    "lon": 80.07805633544922
+  },
+  {
+    "name": "Hosanna Hospital",
+    "type": "hospital",
+    "lat": 12.869400978088379,
+    "lon": 80.0829086303711
+  },
+  {
+    "name": "Sanjeevi's Ayush Hospital",
+    "type": "hospital",
+    "lat": 12.928512573242188,
+    "lon": 80.11390686035156
+  },
+  {
+    "name": "AG Multi Speciality Hospital",
+    "type": "hospital",
+    "lat": 12.92521858215332,
+    "lon": 80.11254119873047
+  },
+  {
+    "name": "N S Hospital",
+    "type": "hospital",
+    "lat": 12.927460670471191,
+    "lon": 80.11434173583984
+  },
+  {
+    "name": "PK Multi Speciality Hospital",
+    "type": "hospital",
+    "lat": 12.92931079864502,
+    "lon": 80.11888885498047
+  },
+  {
+    "name": "Jyothi Siddha Ayurveda Hospital",
+    "type": "hospital",
+    "lat": 12.930529594421387,
+    "lon": 80.11858367919922
+  },
+  {
+    "name": "LPR Hospital",
+    "type": "hospital",
+    "lat": 12.923229217529297,
+    "lon": 80.09723663330078
+  },
+  {
+    "name": "Sarjana Hospital",
+    "type": "hospital",
+    "lat": 12.926485061645508,
+    "lon": 80.1026611328125
+  },
+  {
+    "name": "Sree Devi Hospital",
+    "type": "hospital",
+    "lat": 12.929335594177246,
+    "lon": 80.11318969726562
+  },
+  {
+    "name": "Jawahar Hospital",
+    "type": "hospital",
+    "lat": 12.922789573669434,
+    "lon": 80.1281967163086
+  },
+  {
+    "name": "Arya Vaidya Shala",
+    "type": "hospital",
+    "lat": 12.923928260803223,
+    "lon": 80.12803649902344
+  },
+  {
+    "name": "Dr. Mehta Hospital",
+    "type": "hospital",
+    "lat": 12.932398796081543,
+    "lon": 80.11951446533203
+  },
+  {
+    "name": "Seshagiri Hospital",
+    "type": "hospital",
+    "lat": 12.930127143859863,
+    "lon": 80.11957550048828
+  },
+  {
+    "name": "Udhayam Maternity and General Hospital",
+    "type": "hospital",
+    "lat": 12.929254531860352,
+    "lon": 80.11776733398438
+  },
+  {
+    "name": "Children Care Centre",
+    "type": "hospital",
+    "lat": 12.926130294799805,
+    "lon": 80.10597229003906
+  },
+  {
+    "name": "Madhu Hospital",
+    "type": "hospital",
+    "lat": 12.925320625305176,
+    "lon": 80.12703704833984
+  },
+  {
+    "name": "Vithagan Health Care Hospital",
+    "type": "hospital",
+    "lat": 12.923401832580566,
+    "lon": 80.1292724609375
+  },
+  {
+    "name": "Arul Hospital",
+    "type": "hospital",
+    "lat": 12.92542552947998,
+    "lon": 80.10621643066406
+  },
+  {
+    "name": "A.G Hospital",
+    "type": "hospital",
+    "lat": 12.926482200622559,
+    "lon": 80.11178588867188
+  },
+  {
+    "name": "Apollo Hospital",
+    "type": "hospital",
+    "lat": 12.924382209777832,
+    "lon": 80.10612487792969
+  },
+  {
+    "name": "Parvathy Ortho Hospital",
+    "type": "hospital",
+    "lat": 12.926421165466309,
+    "lon": 80.10781860351562
+  },
+  {
+    "name": "Rainbow Women and Children's Hospital",
+    "type": "hospital",
+    "lat": 12.925561904907227,
+    "lon": 80.1141357421875
+  },
+  {
+    "name": "Elmer Kidney Care",
+    "type": "hospital",
+    "lat": 12.927288055419922,
+    "lon": 80.11298370361328
+  },
+  {
+    "name": "Sri Jayam Hospital",
+    "type": "hospital",
+    "lat": 12.927950859069824,
+    "lon": 80.11522674560547
+  },
+  {
+    "name": "Raindew Hospital",
+    "type": "hospital",
+    "lat": 12.924969673156738,
+    "lon": 80.11219024658203
+  },
+  {
+    "name": "M.J. Hospital",
+    "type": "hospital",
+    "lat": 12.922598838806152,
+    "lon": 80.12805938720703
+  },
+  {
+    "name": "Sudar Hospital",
+    "type": "hospital",
+    "lat": 12.930281639099121,
+    "lon": 80.11758422851562
+  },
+  {
+    "name": "Sai Vijay Ayurvedic Herbal Health Care",
+    "type": "hospital",
+    "lat": 12.923323631286621,
+    "lon": 80.12703704833984
+  },
+  {
+    "name": "Rajarajan Venkateshan Hospital",
+    "type": "hospital",
+    "lat": 12.926107406616211,
+    "lon": 80.10608673095703
+  },
+  {
+    "name": "Dhanwanthralaya Ayurveda Speciality Hospital",
+    "type": "hospital",
+    "lat": 12.9309720993042,
+    "lon": 80.10710906982422
+  },
+  {
+    "name": "Dhanwantralaya",
+    "type": "hospital",
+    "lat": 12.926297187805176,
+    "lon": 80.11210632324219
+  },
+  {
+    "name": "Deepam Rehabilitation Centre",
+    "type": "hospital",
+    "lat": 12.916386604309082,
+    "lon": 80.1789321899414
+  },
+  {
+    "name": "HCL Health Care",
+    "type": "hospital",
+    "lat": 12.904472351074219,
+    "lon": 80.21680450439453
+  },
+  {
+    "name": "Ganesh Hospital",
+    "type": "hospital",
+    "lat": 12.908258438110352,
+    "lon": 80.1570053100586
+  },
+  {
+    "name": "Centre For Vision and Eye Surgery",
+    "type": "hospital",
+    "lat": 12.894830703735352,
+    "lon": 80.22330474853516
+  },
+  {
+    "name": "S.V. Hospital",
+    "type": "hospital",
+    "lat": 12.906907081604004,
+    "lon": 80.20268249511719
+  },
+  {
+    "name": "Bethel Hospital",
+    "type": "hospital",
+    "lat": 12.911430358886719,
+    "lon": 80.15631103515625
+  },
+  {
+    "name": "Sai Babaji's Accupuncture Centre",
+    "type": "hospital",
+    "lat": 12.918646812438965,
+    "lon": 80.17121124267578
+  },
+  {
+    "name": "Shanthi General Hospital",
+    "type": "hospital",
+    "lat": 12.923306465148926,
+    "lon": 80.15299987792969
+  },
+  {
+    "name": "Karthick Children's Hospital",
+    "type": "hospital",
+    "lat": 12.912322044372559,
+    "lon": 80.19246673583984
+  },
+  {
+    "name": "Arun Hospital",
+    "type": "hospital",
+    "lat": 12.91497802734375,
+    "lon": 80.1948013305664
+  },
+  {
+    "name": "Radial Ortho Speciality Hospital",
+    "type": "hospital",
+    "lat": 12.91319751739502,
+    "lon": 80.19159698486328
+  },
+  {
+    "name": "Maternity and Child Care Hospital",
+    "type": "hospital",
+    "lat": 12.916486740112305,
+    "lon": 80.18965911865234
+  },
+  {
+    "name": "Sanjeevi's Ayurveda Therapy Centre",
+    "type": "hospital",
+    "lat": 12.908716201782227,
+    "lon": 80.15716552734375
+  },
+  {
+    "name": "Shri Balaji Diabetes Hospital",
+    "type": "hospital",
+    "lat": 12.915006637573242,
+    "lon": 80.19295501708984
+  },
+  {
+    "name": "Government Hospital",
+    "type": "hospital",
+    "lat": 12.907365798950195,
+    "lon": 80.1571273803711
+  },
+  {
+    "name": "Prayoga Hospital",
+    "type": "hospital",
+    "lat": 12.918235778808594,
+    "lon": 80.15251159667969
+  },
+  {
+    "name": "Swaram Hospital and Speciality Clinic",
+    "type": "hospital",
+    "lat": 12.901179313659668,
+    "lon": 80.22859954833984
+  },
+  {
+    "name": "C-Dot Hospital",
+    "type": "hospital",
+    "lat": 12.90727424621582,
+    "lon": 80.2027359008789
+  },
+  {
+    "name": "KL Hospital",
+    "type": "hospital",
+    "lat": 12.900672912597656,
+    "lon": 80.22832489013672
+  },
+  {
+    "name": "Mugavari Eye Hospital and Research Institute",
+    "type": "hospital",
+    "lat": 12.91671085357666,
+    "lon": 80.19214630126953
+  },
+  {
+    "name": "Global Hospital",
+    "type": "hospital",
+    "lat": 12.906006813049316,
+    "lon": 80.20726776123047
+  },
+  {
+    "name": "4 Squares Dentistry",
+    "type": "hospital",
+    "lat": 12.921464920043945,
+    "lon": 80.16513061523438
+  },
+  {
+    "name": "S B Hospital",
+    "type": "hospital",
+    "lat": 12.846111297607422,
+    "lon": 80.22638702392578
+  },
+  {
+    "name": "Chennai Best Acupuncture Clinic in OMR Padur",
+    "type": "hospital",
+    "lat": 12.81248950958252,
+    "lon": 80.22578430175781
+  },
+  {
+    "name": "Dental College & Hospital",
+    "type": "hospital",
+    "lat": 12.870514869689941,
+    "lon": 80.22337341308594
+  },
+  {
+    "name": "Selaiyur Police Station",
+    "type": "police",
+    "lat": 12.922952613207777,
+    "lon": 80.13522886593208
+  },
+  {
+    "name": "D3 Guduvancheri Police Station",
+    "type": "police",
+    "lat": 12.84399945841589,
+    "lon": 80.06035497882233
+  },
+  {
+    "name": "HomeoCare International Hospital",
+    "type": "hospital",
+    "lat": 12.924878876658811,
+    "lon": 80.11268213485073
+  },
+  {
+    "name": "Nirmal Eye Hospital",
+    "type": "hospital",
+    "lat": 12.929765000855182,
+    "lon": 80.11616506327526
+  },
+  {
+    "name": "Annai Arul Hospital",
+    "type": "hospital",
+    "lat": 12.920700277860908,
+    "lon": 80.08808676290104
+  },
+  {
+    "name": "Gleneagles Global Heath City",
+    "type": "hospital",
+    "lat": 12.898178382933748,
+    "lon": 80.20612347180077
+  },
+  {
+    "name": "Government Primary Health Centre",
+    "type": "hospital",
+    "lat": 12.791205867612938,
+    "lon": 80.03291309530165
+  },
+  {
+    "name": "Hindu Mission Hospital",
+    "type": "hospital",
+    "lat": 12.923855397847204,
+    "lon": 80.11379773811124
+  }
+]
